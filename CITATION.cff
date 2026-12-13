@@ -1,0 +1,25 @@
+cff-version: "1.2.0"
+message: "Please cite the preprint by shred. For the accompanying Lean formalization, cite software version 1.0.0."
+title: "A fixed mixed-scale criterion for the Laguerre–Pólya class"
+type: software
+authors:
+  - family-names: "shred"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: Apache-2.0
+keywords:
+  - "Laguerre–Pólya class"
+  - "entire functions"
+  - "generalized Laguerre inequalities"
+  - "Lean"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "A fixed mixed-scale criterion for the Laguerre–Pólya class"
+  authors:
+    - family-names: "shred"
+  year: 2026
+  date-published: "2026-12-13"
+  version: "1.0.0"
+  filename: "paper.pdf"
+  license: CC-BY-4.0
