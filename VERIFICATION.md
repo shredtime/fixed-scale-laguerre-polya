@@ -34,7 +34,7 @@ lake env lean -j1 --run ReplaySet.lean modules.txt NeonLean.characterization Neo
 
 Check the exit status of every command. Use the explicit `NeonLean.L4` target. The older `NeonLean` umbrella is one of its imports. The [manifest of modules](modules.txt) is for replay. It names the 94 library modules and both supplemental checks. The two check programs themselves introduce no assumptions into the theorem. Run the verifier only on trusted Lean libraries and compiled inputs. Its diagnostic output includes local file paths.
 
-## Direct offline workflow used for v1.0.0
+## Direct offline workflow
 
 Point `LEAN_SYSROOT` at the installed Lean distribution. Use its actual `bin/lean` executable (`lean.exe` on Windows). Avoid toolchain shims. In a fresh extraction, create an empty `objects` directory. Set `LEAN_PATH` to its absolute path, then each public package's `.lake/build/lib/lean` directory in reverse lockfile order, then the toolchain's `lib/lean`. Use the operating system's path separator. These paths must contain no previously compiled project modules. Only use an existing, trusted, version-matched cache. Keep all build products out of the release.
 
@@ -76,6 +76,10 @@ subprocess.run([lean, "-j1", "--run", "ReplaySet.lean", "modules.txt", *targets]
 ```
 
 ## Observed results
+
+For v1.0.1, a fresh run of `Check.lean` and a focused kernel replay reproduced the v1.0.0 output below. The check used the pinned toolchain and 284 previously compiled object parts from the package-aware build described below. Their SHA3-256 digests matched the recorded values. All 102 formal verification inputs were byte-for-byte identical to v1.0.0. The [README](README.md) reproduces the output of `#check NeonLean.characterization`. To inspect the assumptions, run `#print axioms NeonLean.characterization` after `import NeonLean.L4`.
+
+### Original v1.0.0 builds
 
 Two fresh source builds on Windows x64 each compiled all 94 library modules plus the indexed statement and the ordinary convergence supplement. Each passed the check program and joint kernel replay. Both reported exactly 65,197 declarations reachable from the main theorem, including 556 local declarations. The two runs gave identical theorem checks and transitive axiom sets.
 

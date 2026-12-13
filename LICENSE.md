@@ -1,7 +1,7 @@
 # License and attribution
 
 **A fixed mixed-scale criterion for the Laguerre–Pólya class**  
-**shred** · v1.0.0 · 13 December 2026
+**shred** · v1.0.1 · 13 December 2026
 
 The permissions below apply to the original contributions in the specified files. Each license covers a different part of the release.
 

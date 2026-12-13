@@ -1,6 +1,6 @@
 # A fixed mixed-scale criterion for the Laguerre–Pólya class
 
-**shred** · v1.0.0 · 13 December 2026
+**shred** · v1.0.1 · 13 December 2026
 
 > Theorem 1.1 has a formal proof in Lean. The exposition and its correspondence with that proof await independent specialist review.
 
@@ -1032,13 +1032,17 @@ These acknowledgments describe research contributions. The author, shred, takes 
 
 ### 9.3 Historical limitations
 
-Relevant precedents include classical proximate orders, Azarin's dilation limits, Fryntov's homogeneous limits and Eremenko and Fryntov's averaging argument for a circular maximum inequality. Whether Rintaro Yoshida's 2013 dissertation covers one prescribed list of mixed scales remains unresolved.
+Relevant precedents include classical proximate orders, Azarin's dilation limits, Fryntov's homogeneous limits and Eremenko and Fryntov's averaging argument for a circular maximum inequality.
+
+Yoshida's 2013 dissertation restates Cardon's product criterion in Theorem 61 (p. 26, equation (2.19)). It requires a nonzero real entire function equal to a Gaussian factor times an entire function of genus zero or one. In Section 2.5, Theorem 71 (pp. 30–33) removes the growth restrictions from the sufficient direction of Theorem 62 (p. 26). The complex Laguerre inequality in (2.20) and (2.30) tests the individual function through the vertical variation of its squared modulus.
+
+The mixed case of Theorem 1.1 requires coefficientwise nonnegativity of one fixed product at unequal imaginary scales. The cited results do not directly establish this unrestricted characterization. Possible indirect deductions remain open.
 
 The Solved Conjectures Project credits Cinna Davis and GPT-6.2 Astra at project level. Its public counterexample to the broader conjecture in Section 1.2 appears in an unrefereed note. The proof here is independent of that example. No claim of originality or priority is made.
 
 ### References
 
-The bibliographic details and theorem references below await final checks against primary sources.
+The references other than Yoshida still await final checks against primary sources.
 
 **Azarin, V. S.** On the asymptotic behavior of subharmonic functions of finite order. Mathematics of the USSR-Sbornik 36 (1980), 135–154.
 
@@ -1058,6 +1062,6 @@ The bibliographic details and theorem references below await final checks agains
 
 **Solved Conjectures Project.** Csordas–Vishnyakova conjecture: proof (2026). Unrefereed note. https://itsdavis.com/solved-conjectures/results/csordas-vishnyakova/proof/
 
-**Yoshida, R.** Linear and non-linear operators, and the distribution of zeros of entire functions. PhD dissertation, University of Hawai‘i at Mānoa (2013). MR3211404.
+**Yoshida, Rintaro.** Linear and non-linear operators, and the distribution of zeros of entire functions. PhD dissertation, University of Hawai‘i at Mānoa, August 2013. MR3211404. https://hdl.handle.net/10125/29455
 
 > This manuscript is licensed by shred under Creative Commons Attribution 4.0 International (CC BY 4.0). Third-party materials retain their own terms. https://creativecommons.org/licenses/by/4.0/

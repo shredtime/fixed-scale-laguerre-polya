@@ -24,4 +24,4 @@ Separate AI reviews included a blind investigation and a later reading of an ear
 
 The counterexample to the broader conjecture is credited to the **Solved Conjectures Project**, with project-level credit to Cinna Davis and GPT-6.2 Astra. That credit concerns the separate counterexample discussed in Sections 1.2 and 9.3.
 
-Lean checks a precise formal assertion. Interpreting the definitions, assessing the exposition and verifying the historical account require human judgment. The comparison with Rintaro Yoshida’s 2013 dissertation remains open. No historical priority, completed specialist review or peer review is claimed.
+Lean checks a precise formal assertion. Interpreting the definitions, assessing the exposition and verifying the historical account require human judgment. Section 9.3 compares the relevant theorem statements and arguments in Rintaro Yoshida’s 2013 dissertation. Possible indirect deductions remain open. No historical priority, completed specialist review or peer review is claimed.
