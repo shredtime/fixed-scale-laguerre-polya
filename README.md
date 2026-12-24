@@ -2,6 +2,8 @@
 
 **Tyler Mills** · Formally verified mathematical preprint · v1.0.2 · 24 December 2026
 
+[![DOI 10.5281/zenodo.25589730](https://zenodo.org/badge/DOI/10.5281/zenodo.25589730.svg)](https://doi.org/10.5281/zenodo.25589730)
+
 For a real entire function, **one fixed polynomial** of the form below suffices to test membership in the Laguerre–Pólya class. The criterion uses all even Taylor coefficients at all real centers and assumes no bound on the order of growth.
 
 [Read the paper](paper.pdf) · [Find the Lean theorem](NeonLean/L4/Characterization.lean) · [Check the definitions](FORMALIZATION.md) · [Reproduce the verification](VERIFICATION.md)
