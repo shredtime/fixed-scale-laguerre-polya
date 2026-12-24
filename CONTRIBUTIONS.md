@@ -1,10 +1,10 @@
 # Contributions and research methods
 
-**shred** is the human investigator and sole responsible author of *A fixed mixed-scale criterion for the Laguerre–Pólya class*. Gemini Neon and OpenAI Astra are model designations. Lumen is the name shred gave the research assistant. AI systems receive credit for their contributions and have no authorship, legal responsibility or signatory role.
+**Tyler Mills** is the human investigator and sole responsible author of *A fixed mixed-scale criterion for the Laguerre–Pólya class*. Gemini Neon and OpenAI Astra are model designations. Lumen is the name Tyler Mills gave the research assistant. AI systems receive credit for their contributions and have no authorship, legal responsibility or signatory role.
 
 ## Discovery and proof development
 
-**shred** selected the problem, directed the investigation of one fixed test with imaginary roots, preserved successive drafts and arranged separate mathematical and literature checks. The investigator directed the Lean work, suggested comparing positive heights and using averaging in the recurrence, and relayed proposals on local factor removal, coefficient recovery, finite-prefix estimates and common cutoffs.
+**Tyler Mills** selected the problem, directed the investigation of one fixed test with imaginary roots, preserved successive drafts and arranged separate mathematical and literature checks. The investigator directed the Lean work, suggested comparing positive heights and using averaging in the recurrence, and relayed proposals on local factor removal, coefficient recovery, finite-prefix estimates and common cutoffs.
 
 **Gemini Neon**, the AI model used during the original investigation, discovered the restricted characterization and developed its initial proof strategy. This included symmetrization, the finite-order argument and the analysis of high orders. Some early arguments had gaps, and Neon contributed subsequent corrections.
 

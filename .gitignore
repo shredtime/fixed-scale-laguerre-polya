@@ -5,6 +5,7 @@
 !/NeonLean/L4/
 !/.gitattributes
 !/.gitignore
+!/.zenodo.json
 !/CHANGELOG.md
 !/CITATION.cff
 !/CONTRIBUTIONS.md

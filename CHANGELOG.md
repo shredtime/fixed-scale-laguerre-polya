@@ -1,5 +1,9 @@
 # Version history
 
+## v1.0.2 · 24 December 2026
+
+The preprint, contribution record and citation metadata now give the author's full name, Tyler Mills. This archival release adds Zenodo metadata. The mathematical arguments, formal verification inputs and licensing terms are unchanged.
+
 ## v1.0.1 · 13 December 2026
 
 - Section 9.3 and the bibliography now distinguish Cardon’s fixed-product criterion in Yoshida’s Theorem 61 from the single-function inequality in Theorems 62 and 71. The direct comparison leaves possible indirect deductions and questions of priority open.
@@ -8,7 +12,7 @@
 
 ## v1.0.0 · 13 December 2026
 
-**shred** is the human investigator and sole responsible author. The paper and [contribution record](CONTRIBUTIONS.md) credit Gemini Neon with the discovery and initial proof strategy, Lumen with mathematical development and coordination, and OpenAI’s Astra models with reconstruction, Lean formalization and verification. Gemini Neon and OpenAI Astra are model designations. The investigator named the GPT Astra 6.2-powered research assistant “Lumen”. The attribution correction leaves the theorem, proof and Lean inputs unchanged.
+**Tyler Mills** is the human investigator and sole responsible author. The paper and [contribution record](CONTRIBUTIONS.md) credit Gemini Neon with the discovery and initial proof strategy, Lumen with mathematical development and coordination, and OpenAI’s Astra models with reconstruction, Lean formalization and verification. Gemini Neon and OpenAI Astra are model designations. The investigator named the GPT Astra 6.2-powered research assistant “Lumen”. The attribution correction leaves the theorem, proof and Lean inputs unchanged.
 
 This first release pairs Theorem 1.1 with its Lean proof, an indexed restatement, a supplementary convergence proof, a kernel replay program and instructions for checking the result. It includes the manuscript, contribution history, upstream software notices and SHA3-256 file digests.
 

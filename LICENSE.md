@@ -1,7 +1,7 @@
 # License and attribution
 
 **A fixed mixed-scale criterion for the Laguerre–Pólya class**  
-**shred** · v1.0.1 · 13 December 2026
+**Tyler Mills** · v1.0.2 · 24 December 2026
 
 The permissions below apply to the original contributions in the specified files. Each license covers a different part of the release.
 
@@ -14,13 +14,13 @@ The permissions below apply to the original contributions in the specified files
 
 ## Software
 
-Copyright 2026 shred
+Copyright 2026 Tyler Mills
 
 The original code identified above is licensed under the Apache License, Version 2.0 (SPDX identifier `Apache-2.0`). Use and distribution are subject to its terms. The license sets out the applicable warranty disclaimer and limitations of liability. See the full license in this release.
 
 ## Manuscript
 
-The manuscript and accompanying prose identified above are licensed under Creative Commons Attribution 4.0 International (SPDX identifier `CC-BY-4.0`). Credit **shred**, identify the work and version, link to the source when available, retain applicable notices, provide the license link and indicate any changes. See the full terms in this release or at https://creativecommons.org/licenses/by/4.0/.
+The manuscript and accompanying prose identified above are licensed under Creative Commons Attribution 4.0 International (SPDX identifier `CC-BY-4.0`). Credit **Tyler Mills**, identify the work and version, link to the source when available, retain applicable notices, provide the license link and indicate any changes. See the full terms in this release or at https://creativecommons.org/licenses/by/4.0/.
 
 ## Scope and exclusions
 

@@ -1,6 +1,6 @@
 # A fixed mixed-scale criterion for the Laguerre–Pólya class
 
-**shred** · v1.0.1 · 13 December 2026
+**Tyler Mills** · v1.0.2 · 24 December 2026
 
 > Theorem 1.1 has a formal proof in Lean. The exposition and its correspondence with that proof await independent specialist review.
 
@@ -1018,7 +1018,7 @@ Lean checks the formal statement and its proof. The translation of the mathemati
 
 ### 9.2 Research contributions
 
-The human investigator and responsible author, shred, selected the problem, directed the investigation and formalization, preserved successive drafts and requested independent checks.
+The human investigator and responsible author, Tyler Mills, selected the problem, directed the investigation and formalization, preserved successive drafts and requested independent checks.
 
 Gemini Neon, the AI model used during the original investigation, discovered the restricted characterization and developed its initial proof strategy. This included symmetrization, the finite-order argument and the analysis of high orders. Some early arguments had gaps, and Neon contributed subsequent corrections.
 
@@ -1028,7 +1028,7 @@ The investigator suggested comparing positive heights and averaging in the recur
 
 OpenAI's Astra models, operating through ChatGPT Work Mode in multiple independent research and verification agents, developed the disk estimates, direct comparison, discrete limiting argument and two-reflection proof. They implemented the Lean formalization and assisted with verification, critical review and manuscript preparation.
 
-These acknowledgments describe research contributions. The author, shred, takes sole responsibility for the manuscript. AI systems have no authorship or signatory role. Independent human specialist assessment and peer review remain outstanding.
+These acknowledgments describe research contributions. The author, Tyler Mills, takes sole responsibility for the manuscript. AI systems have no authorship or signatory role. Independent human specialist assessment and peer review remain outstanding.
 
 ### 9.3 Historical limitations
 
@@ -1064,4 +1064,4 @@ The references other than Yoshida still await final checks against primary sourc
 
 **Yoshida, Rintaro.** Linear and non-linear operators, and the distribution of zeros of entire functions. PhD dissertation, University of Hawai‘i at Mānoa, August 2013. MR3211404. https://hdl.handle.net/10125/29455
 
-> This manuscript is licensed by shred under Creative Commons Attribution 4.0 International (CC BY 4.0). Third-party materials retain their own terms. https://creativecommons.org/licenses/by/4.0/
+> This manuscript is licensed by Tyler Mills under Creative Commons Attribution 4.0 International (CC BY 4.0). Third-party materials retain their own terms. https://creativecommons.org/licenses/by/4.0/

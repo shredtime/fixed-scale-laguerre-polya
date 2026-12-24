@@ -1,6 +1,6 @@
 # A fixed mixed-scale criterion for the Laguerre–Pólya class
 
-**shred** · Formally verified mathematical preprint · v1.0.1 · 13 December 2026
+**Tyler Mills** · Formally verified mathematical preprint · v1.0.2 · 24 December 2026
 
 For a real entire function, **one fixed polynomial** of the form below suffices to test membership in the Laguerre–Pólya class. The criterion uses all even Taylor coefficients at all real centers and assumes no bound on the order of growth.
 
@@ -66,7 +66,7 @@ With two scales, for example $1$ and $2$, a single test controls the coefficient
 
 ## Research contributions and status
 
-**shred** is the human investigator and sole responsible author. **Gemini Neon** discovered the restricted characterization and developed its initial proof strategy. A GPT Astra 6.2-powered research assistant named **“Lumen”** contributed to the growth comparison and common averaging strategy, research coordination, critical mathematical review and verification planning.
+**Tyler Mills** is the human investigator and sole responsible author. **Gemini Neon** discovered the restricted characterization and developed its initial proof strategy. A GPT Astra 6.2-powered research assistant named **“Lumen”** contributed to the growth comparison and common averaging strategy, research coordination, critical mathematical review and verification planning.
 
 **OpenAI's Astra models** worked through ChatGPT Work Mode in multiple independent research and verification agents. They developed the disk estimates, direct comparison, discrete limiting argument and two-reflection proof, implemented the Lean formalization and assisted with verification and manuscript preparation. See [the contribution record](CONTRIBUTIONS.md) and Section 9 of the paper.
 
@@ -80,8 +80,8 @@ Section 9.3 of the [paper](paper.pdf) explains why these dissertation results do
 
 ## Citation and licenses
 
-Cite **shred**, *A fixed mixed-scale criterion for the Laguerre–Pólya class*, v1.0.1, 13 December 2026. [CITATION.cff](CITATION.cff) records the paper and software separately.
+Cite **Tyler Mills**, *A fixed mixed-scale criterion for the Laguerre–Pólya class*, v1.0.2, 24 December 2026. [CITATION.cff](CITATION.cff) records the paper and software separately.
 
 The original Lean sources and verification programs use [Apache-2.0](LICENSES/Apache-2.0.txt). The manuscript uses [CC BY 4.0](LICENSES/CC-BY-4.0.txt). See [license scope and attribution](LICENSE.md) and the [third-party notes](THIRD-PARTY.md).
 
-For the exact versioned ZIP, download `fixed-scale-laguerre-polya-v1.0.1.zip` and `ARTIFACTS.sha3-256` from the v1.0.1 release. The latter gives the SHA3-256 digest of that ZIP. GitHub generates its own source archives separately. The [internal manifest](SHA3-256SUMS.txt) verifies the extracted files.
+The [file manifest](SHA3-256SUMS.txt) records the SHA3-256 digest of each file in the release except the manifest itself. To check a downloaded archive, extract it first and verify the files in its root directory.

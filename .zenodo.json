@@ -1,0 +1,21 @@
+{
+  "title": "A fixed mixed-scale criterion for the Laguerre–Pólya class",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Mills, Tyler"
+    }
+  ],
+  "description": "<p>For a fixed finite multiset of positive scales, form the product of an entire function evaluated at the corresponding pairs of imaginary shifts. The paper proves that nonnegativity of every even Taylor coefficient in the shift parameter at every real center characterizes the Laguerre–Pólya class among real entire functions. No growth bound is assumed. The archive includes a Lean 4 formalization of Theorem 1.1 and instructions for checking the proof.</p><p><a href=\"https://github.com/shredtime/fixed-scale-laguerre-polya/blob/v1.0.2/paper.pdf\">Read the preprint (PDF)</a>. This preprint has not undergone independent peer review. The contribution statement describes the use of AI assistance.</p><p>The paper and explanatory text are licensed under CC BY 4.0. The accompanying original code is licensed under Apache 2.0. See LICENSE.md for details.</p>",
+  "version": "1.0.2",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Laguerre–Pólya class",
+    "entire functions",
+    "generalized Laguerre inequalities",
+    "Lean"
+  ]
+}
